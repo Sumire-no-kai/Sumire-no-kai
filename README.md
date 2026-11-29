@@ -24,6 +24,12 @@ I'm a **Computer Science student**. I build Android apps and developer tools, an
 
 Also building **[Note Portal](https://github.com/Sumire-no-kai/Personal-Study-Portal-Framework)**, a desktop reader for local Markdown folders, with search, LaTeX math, and saved reading positions. **Windows beta · Experimental Apple Silicon macOS preview.**
 
+<p align="center">
+  <a href="https://buymeacoffee.com/edward_lee">
+    <img src="https://img.shields.io/badge/Support%20me-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support me on Buy Me a Coffee">
+  </a>
+</p>
+
 ### Open source
 
 I contribute to **[Qwen Code](https://github.com/QwenLM/qwen-code)**. A couple of merged fixes:
