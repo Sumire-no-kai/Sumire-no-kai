@@ -13,6 +13,12 @@ I'm a **Computer Science student**. I build Android apps and developer tools, an
 
 > **Open to internships in full-stack development and AI.**
 
+<p align="center">
+  <a href="https://buymeacoffee.com/edward_lee">
+    <img src="https://img.shields.io/badge/Support%20me-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support me on Buy Me a Coffee">
+  </a>
+</p>
+
 ### Selected work
 
 | Project | What it's about | Built with |
@@ -23,12 +29,6 @@ I'm a **Computer Science student**. I build Android apps and developer tools, an
 | **[RedCell](https://github.com/Sumire-no-kai/RedCell)** | A research toolkit for testing prompt injection, data leaks, and unauthorized tool use in AI agents, with reproducible traces and regression tests. | Python · asyncio · SQLite |
 
 Also building **[Note Portal](https://github.com/Sumire-no-kai/Personal-Study-Portal-Framework)**, a desktop reader for local Markdown folders, with search, LaTeX math, and saved reading positions. **Windows beta · Experimental Apple Silicon macOS preview.**
-
-<p align="center">
-  <a href="https://buymeacoffee.com/edward_lee">
-    <img src="https://img.shields.io/badge/Support%20me-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support me on Buy Me a Coffee">
-  </a>
-</p>
 
 ### Open source
 
