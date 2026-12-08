@@ -3,10 +3,6 @@
   <img src="assets/sumire-studio-banner-light.svg" width="100%" alt="Sumire Studio — building useful software, exploring how it works">
 </picture>
 
-<p align="center">
-  <a href="https://sumirenokai.com">Sumire Studio</a>
-</p>
-
 I'm a **Computer Science student**. I build Android apps and developer tools, and explore how language models work and how to test the security of AI agents.
 
 > **Open to internships in full-stack development and AI.**
