@@ -4,9 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://xiaonan.dev">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://sumirenokai.com">Sumire Studio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/xiaonan-li-utokyo/">LinkedIn</a>
+  <a href="https://sumirenokai.com">Sumire Studio</a>
 </p>
 
 I'm a **Computer Science student**. I build Android apps and developer tools, and explore how language models work and how to test the security of AI agents.
