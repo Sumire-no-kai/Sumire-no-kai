@@ -1,39 +1,24 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sumire-studio-banner-dark.svg">
-  <img src="assets/sumire-studio-banner-light.svg" width="100%" alt="Sumire Studio — building useful software, exploring how it works">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/violets-still-dark.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/violets-still-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/violets-dark.webp">
+  <img src="assets/violets-light.webp" width="100%" alt="Porcelain violets in purple, white and black, swaying slowly. Sumire is Japanese for violet.">
 </picture>
 
-I'm a **Computer Science student**. I build Android apps and developer tools, and explore how language models work and how to test the security of AI agents.
+I'm a computer science student. I build AI agents and Android apps, and I train language models from scratch to learn how they work.
 
-> **Open to internships in full-stack development and AI.**
+**Open to internships in AI and full-stack development.**
 
-<p align="center">
-  <a href="https://buymeacoffee.com/edward_lee">
-    <img src="https://img.shields.io/badge/Support%20me-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support me on Buy Me a Coffee">
-  </a>
-</p>
-
-### Selected work
-
-| Project | What it's about | Built with |
-| :--- | :--- | :--- |
-| **[Vesqen](https://github.com/Sumire-no-kai/Vesqen)** | An offline Android player for lossless music that shows how audio gets from the file to your headphones. | Kotlin · Jetpack Compose · Media3 |
-| **[SkyLink](https://skylink.sumirenokai.com/)** | An Android app for direct, encrypted sharing of files, folders, and text between nearby devices. **Closed source · In development.** | Kotlin · Jetpack Compose |
-| **[Wippen](https://github.com/Sumire-no-kai/Wippen)** | An open-source terminal coding agent that supports multiple model providers and logs model and tool calls for inspection. [Beta on PyPI](https://pypi.org/project/wippen/). | Python |
-| **[GPT-2 from Scratch](https://github.com/Sumire-no-kai/GPT2-from-scratch)** | A PyTorch implementation of GPT-2 124M, with output checks using the original pretrained weights. | Python · PyTorch |
-| **[RedCell](https://github.com/Sumire-no-kai/RedCell)** | A research toolkit for testing prompt injection, data leaks, and unauthorized tool use in AI agents, with reproducible traces and regression tests. | Python · asyncio · SQLite |
-
-Also building **[Note Portal](https://github.com/Sumire-no-kai/Personal-Study-Portal-Framework)**, a desktop reader for local Markdown folders, with search, LaTeX math, and saved reading positions. **Windows beta · Experimental Apple Silicon macOS preview.**
+<a href="https://github.com/Sumire-no-kai/Wippen"><img src="assets/cover-wippen.svg" width="33.33%" alt="Wippen: a terminal coding agent that asks before it acts and logs every step"></a><a href="https://github.com/Sumire-no-kai/GPT2-from-scratch"><img src="assets/cover-gpt2.svg" width="33.33%" alt="GPT-2 from scratch: 124M parameters, validation loss 3.075 against 3.300 for OpenAI's model on the same text"></a><a href="https://github.com/Sumire-no-kai/RedCell"><img src="assets/cover-redcell.svg" width="33.33%" alt="RedCell: compares two versions of an AI agent and checks what each one really did"></a><a href="https://github.com/Sumire-no-kai/Vesqen"><img src="assets/cover-vesqen.svg" width="33.33%" alt="Vesqen: an offline music player for Android"></a><a href="https://skylink.sumirenokai.com/"><img src="assets/cover-skylink.svg" width="33.33%" alt="SkyLink: sends files straight to the device next to you"></a><a href="https://github.com/Sumire-no-kai/Personal-Study-Portal-Framework"><img src="assets/cover-note-portal.svg" width="33.33%" alt="Note Portal: turns a folder of Markdown notes into a reading site on your computer"></a>
 
 ### Open source
 
-I contribute to **[Qwen Code](https://github.com/QwenLM/qwen-code)**. A couple of merged fixes:
+I fix bugs in [Qwen Code](https://github.com/QwenLM/qwen-code), an open-source coding agent.
 
-- **[Keeping long-running sessions from retaining completed results](https://github.com/QwenLM/qwen-code/pull/15347)** — investigated memory growth and fixed promise races in the ACP bridge.
-- **[Handling occupied Local Control ports](https://github.com/QwenLM/qwen-code/pull/12352)** — use an available port and advertise the address the listener actually bound.
+- [A memory leak in its background daemon](https://github.com/QwenLM/qwen-code/pull/15347): in the reporter's re-test, the heap at hour 8 fell from 890 MB to 107 MB.
+- [A port conflict](https://github.com/QwenLM/qwen-code/pull/12352) that used to return a bare HTTP 500.
+- [Messages that went to the wrong agent](https://github.com/QwenLM/qwen-code/pull/10083).
 
-[More contributions ↗](https://github.com/pulls?q=is%3Apr+author%3ASumire-no-kai+is%3Amerged+repo%3AQwenLM%2Fqwen-code)
+[All merged pull requests](https://github.com/pulls?q=is%3Apr+author%3ASumire-no-kai+is%3Amerged+repo%3AQwenLM%2Fqwen-code)
 
----
-
-<p align="center"><sub>Building, learning, and sharing the process.</sub></p>
+<sub>Study notes, mostly in Chinese: [LLM applications and agents](https://github.com/Sumire-no-kai/LLM-Applications-and-Agents), [a CPU from logic gates](https://github.com/Sumire-no-kai/Build_CPU-from-logic-gates) · [Buy me a coffee](https://buymeacoffee.com/edward_lee)</sub>
