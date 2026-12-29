@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "description": "Fonts for source/covers.py (all OFL-1.1)",
+  "dependencies": {
+    "@fontsource-variable/geist": "5.2.8",
+    "@fontsource-variable/manrope": "6.0.0",
+    "@fontsource/instrument-serif": "6.0.0",
+    "@fontsource/silkscreen": "6.0.0"
+  }
+}
