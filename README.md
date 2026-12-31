@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/violets-still-dark.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/violets-still-light.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/violets-dark.webp">
-  <img src="assets/violets-light.webp" width="100%" alt="Porcelain violets in purple, white and black, swaying slowly. Sumire is Japanese for violet.">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/newyear-still-dark.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/newyear-still-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/newyear-dark.webp">
+  <img src="assets/newyear-light.webp" width="100%" alt="Fireworks over porcelain violets. Golden sparks form 2027, above the words Happy New Year.">
 </picture>
 
 I'm a computer science student. I build AI agents and Android apps, and I train language models from scratch to learn how they work.
